@@ -1,0 +1,13 @@
+cd "C:\caminho\da\pasta\do\seu\projeto"
+
+git init
+
+git add .
+
+git commit -m "Primeiro commit - estudos Java"
+
+git branch -M main
+
+git remote add origin https://github.com/SEU-USUARIO/Java-Estudos.git
+
+git push -u origin main
