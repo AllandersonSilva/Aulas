@@ -3,7 +3,7 @@ public class OrdenarNotas {
 
         double[] notas = {7.5, 9.0, 4.5, 8.0, 6.0};
 
-        System.out.println("ordem anterior: ");
+        System.out.println("Ordem anterior: ");
         for (double nota : notas) {
             System.out.print(nota + "| ");
         }
