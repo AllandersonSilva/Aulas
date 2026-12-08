@@ -4,6 +4,7 @@ public class PessoaJuridica extends Contribuinte {
 
     public PessoaJuridica(String nome, String cnpj, double rendimento) {
         super(nome, rendimento);
+        this.cnpj = cnpj;
     }
 
     @Override
@@ -15,6 +16,5 @@ public class PessoaJuridica extends Contribuinte {
     public String toString() {
         return super.toString() + "PessoaJuridica [cnpj=" + cnpj + "]" ;
     }
-
-    
+ 
 }
